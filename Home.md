@@ -3,6 +3,7 @@
 ## Defaults
 
 By default Comvert will convert all .CBR files to .CBZ, if ran without any switches.
+
 By default Comvert will also write 2 log files in the current working directory:
 
 1) comvert.log - Contains standard output from execution
