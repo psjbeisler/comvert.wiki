@@ -18,15 +18,15 @@ At the same time, those than execute it from the CLI in the foreground will see 
 
 There are several switches to help get the most out of Comvert:
 
-  -s [ source directory ]
+ ` -s [ source directory ]`
 
-  -i [ input file type {cbr,cbz,cbt,cb7} ]
+  `-i [ input file type {cbr,cbz,cbt,cb7} ]`
 
-  -o [ output file type {cbz,cbt,cb7} ]
+  `-o [ output file type {cbz,cbt,cb7} ]`
 
       7-Zip doesn't support .rar ouput
 
-  -q
+  `-q`
 
       quiet, no log file in working directory
 
