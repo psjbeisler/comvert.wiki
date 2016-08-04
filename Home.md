@@ -24,6 +24,6 @@ There are several switches to help get the most out of Comvert:
 
 While working with archives Comvert will also search for junk files we don't need and remove them.
 
-1) Removes Thumbs.db
+> Removes Thumbs.db
 
-2) Removes .DS_Store
+> Removes .DS_Store
