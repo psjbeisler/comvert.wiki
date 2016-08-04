@@ -6,7 +6,7 @@ By default Comvert will convert all .CBR files to .CBZ, if ran without any switc
 
 By default Comvert will write 1 log file in the working directory:
 
-1) suspicious_files.txt - Files that are named like scan credits, but might not be
+> suspicious_files.txt - Files that are named like scan credits, but might not be
 
 ## Switches
 
