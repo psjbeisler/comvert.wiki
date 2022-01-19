@@ -18,7 +18,7 @@ There are several switches to help get the most out of Comvert:
 
   `-o [ output file type {cbz,cbt,cb7} ]`
 
-      7-Zip doesn't support .rar ouput
+      7-Zip doesn't support .rar output
 
 ### Extras
 
@@ -27,3 +27,5 @@ While working with archives Comvert will also search for junk files we don't nee
 > Thumbs.db
 
 > .DS_Store
+
+> ComicInfo.xml
